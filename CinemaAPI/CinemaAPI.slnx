@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../BLL/BLL.csproj" Id="8c902b37-e5a3-4912-8066-f88f19cc6f5a" />
+  <Project Path="../DAL/DAL.csproj" Id="b3904951-edc7-44e6-830a-1f56483acd72" />
+  <Project Path="../Model/Model.csproj" Id="d84c4772-dece-4199-a2fc-5482413d4177" />
+  <Project Path="CinemaAPI.csproj" />
+</Solution>
