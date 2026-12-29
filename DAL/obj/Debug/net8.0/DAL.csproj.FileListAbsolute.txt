@@ -1,0 +1,15 @@
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\bin\Debug\net8.0\DAL.deps.json
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\bin\Debug\net8.0\DAL.dll
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\bin\Debug\net8.0\DAL.pdb
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\bin\Debug\net8.0\Model.dll
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\bin\Debug\net8.0\Model.pdb
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.csproj.Up2Date
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.dll
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\refint\DAL.dll
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\DAL.pdb
+C:\Users\admin\OneDrive\Documents\code\BTL_cinema_API\DAL\obj\Debug\net8.0\ref\DAL.dll
